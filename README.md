@@ -23,11 +23,17 @@ In this learning activity, I used Generative AI as a learning and troubleshootin
 ### Projects Completed in This Course
 
 Project 1 Chapter 1: Machine Learning Review
+
 Project 2 Chapter 3: Classification
+
 Project 3 Chapter 5: Support Vector Machines
+
 Project 4 Chapter 6: Decision Trees
+
 Project 5 Chapter 8: Dimensionality Reduction
+
 Project 6 Chapter 10: Artificial Neural Networks
+
 Project 7 Chapter 16: Natural Language Processing
 
 ### Link to the Project Notebooks
